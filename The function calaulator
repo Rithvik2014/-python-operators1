@@ -1,0 +1,22 @@
+def add (a,b):
+    return a+b
+def subtract(a,b)
+    return a-b
+def multriply(a,b)
+    return a*b
+def division(a,b)
+    return a/b
+try:
+    num1 = float(input("enter the first number:,"))
+    num2 = float(input("enter the second number:,"))
+    operation = input("choose an operation(+,-,*,/):")
+    if operation =  "+":
+        print("result:",add(num1,num2))
+    if operaton = "-":
+        print("result:",sudtrract(num1,num2))
+    if operation = "*":
+        print("result:",mmultiyply(num1,num2))
+        
+        
+    
+    
